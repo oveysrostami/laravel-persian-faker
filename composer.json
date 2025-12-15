@@ -1,0 +1,30 @@
+{
+    "name": "oveysrostami/laravel-persian-faker",
+    "description": "A Laravel package for generating Persian fake data",
+    "type": "library",
+    "version": "1.0.0",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^12.42",
+        "fakerphp/faker": "^1.24"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Oveysrostami\\LaravelPersianFaker\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Oveysrostami\\LaravelPersianFaker\\PersianFakerServiceProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "Oveys Rostami",
+            "email": "rostami.ov@gmail.com"
+        }
+    ]
+}
